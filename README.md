@@ -1,2 +1,27 @@
-# snake-game
-Repositório destoinado a recriação do fo famoso "Jogo da cobrinha" com Python. Seguindo o tutorial do canal  "João Tinti"
+# 🐍 Snake-game
+Repositório destoinado a recriação do fo famoso "Jogo da cobrinha" com Python. Seguindo o tutorial do canal  "João Tinti" Aplicação desenvolvida para fins de estudo e consolidação de conhecimentos em Python e lógica de programação.
+
+![demo do jogo](assets/Animação.gif)
+
+## ✨ Funcionalidades
+
+- Sistema de pontuação
+- Detecção de colisão (corpo da cobra)
+- Tela de game over
+- Tela de reinício 
+
+## 🛠️ Tecnologias
+
+- Python
+- Pygame
+
+# Clone o repositório
+git clone https://github.com/seu-usuario/snake-game.git
+
+## 📝 Licença
+
+Este projeto está sob a licença MIT.
+
+## 🙏 Créditos
+
+🎥 [João Tinti](https://www.youtube.com/@joao-tinti)
