@@ -1,6 +1,7 @@
 # 🐍 Snake-game
 Repositório destoinado a recriação do fo famoso "Jogo da cobrinha" com Python. Seguindo o tutorial do canal  "João Tinti" Aplicação desenvolvida para fins de estudo e consolidação de conhecimentos em Python e lógica de programação.
 
+## Demo
 ![demo do jogo](assets/Animação.gif)
 
 ## ✨ Funcionalidades
