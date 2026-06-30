@@ -6,10 +6,11 @@ Repositório destinado a recriar o famoso "Jogo da cobrinha" com Python. Seguind
 
 ## ✨ Funcionalidades
 
+- Movimentação com o teclado
 - Sistema de pontuação
 - Detecção de colisão (corpo da cobra)
 - Tela de game over
-- Tela de reinício 
+- Comando para reiniciar o jogo
 
 ## 🛠️ Tecnologias
 
